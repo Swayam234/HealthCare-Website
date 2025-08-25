@@ -1,0 +1,9 @@
+# Prevent committing unwanted files and folders
+*.html
+*.download
+*.log
+*.env
+node_modules/
+fontawesome-free-5.15.3-web/
+images/
+.DS_Store
